@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "advent-of-agents"
+  site-url: "https://mettafore.github.io/advent-of-agents"
+  description: "Completing advetn of agents"
+  repo-branch: main
+  repo-url: "https://github.com/mettafore/advent-of-agents"
