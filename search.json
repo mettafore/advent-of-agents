@@ -1,0 +1,62 @@
+[
+  {
+    "objectID": "core.html",
+    "href": "core.html",
+    "title": "core",
+    "section": "",
+    "text": "source\n\nfoo\n\n foo ()",
+    "crumbs": [
+      "core"
+    ]
+  },
+  {
+    "objectID": "advent_of_agents_1.ipynb.html",
+    "href": "advent_of_agents_1.ipynb.html",
+    "title": "Day 1",
+    "section": "",
+    "text": "Day 2 of Google’s Advent of Agents\nBuild your first AI agent with Gemini 3 in under 5 minutes without writing a single line of code.\n4 lines of text = 1 working AI agent.\nNo Python. No coding. Just YAML.\nI’m not talking about no-code tools with limitations. I’m talking about code-first agents. The ones developers build for real world deployment.\nWhat you get with 4 lines of YAML:\n• A working AI agent powered by Gemini 3 • Google Search integration • Ready to deploy • Zero programming knowledge needed Copy. Paste. Run with built in web UI. That’s it.\nAnd here’s where it gets interesting:\nOnce you have your YAML agent, you can add:\n• Built-in tools (google_search, code_execution) • Custom Python tools (when you’re ready) • Sub-agents for complex workflows • Multi-agent orchestration Start simple. Scale when needed.\nWhat you’ll build today:\nTry building a multi-agent app with MCP using Google ADK (pure YAML).\nYou can find helpful resources in the links section.\nuvx --from google-adk adk create --type=config my_agent\nuvx --from google-adk adk web my_agent/\n\n!cd .. && uvx --from google-adk adk create --type=config my_agent",
+    "crumbs": [
+      "Day 1"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "advent-of-agents",
+    "section": "",
+    "text": "This file will become your README and also the index of your documentation.",
+    "crumbs": [
+      "advent-of-agents"
+    ]
+  },
+  {
+    "objectID": "index.html#developer-guide",
+    "href": "index.html#developer-guide",
+    "title": "advent-of-agents",
+    "section": "Developer Guide",
+    "text": "Developer Guide\nIf you are new to using nbdev here are some useful pointers to get you started.\n\nInstall advent_of_agents in Development mode\n# make sure advent_of_agents package is installed in development mode\n$ pip install -e .\n\n# make changes under nbs/ directory\n# ...\n\n# compile to have changes apply to advent_of_agents\n$ nbdev_prepare",
+    "crumbs": [
+      "advent-of-agents"
+    ]
+  },
+  {
+    "objectID": "index.html#usage",
+    "href": "index.html#usage",
+    "title": "advent-of-agents",
+    "section": "Usage",
+    "text": "Usage\n\nInstallation\nInstall latest from the GitHub repository:\n$ pip install git+https://github.com/mettafore/advent-of-agents.git\nor from conda\n$ conda install -c mettafore advent_of_agents\nor from pypi\n$ pip install advent_of_agents\n\n\nDocumentation\nDocumentation can be found hosted on this GitHub repository’s pages. Additionally you can find package manager specific guidelines on conda and pypi respectively.",
+    "crumbs": [
+      "advent-of-agents"
+    ]
+  },
+  {
+    "objectID": "index.html#how-to-use",
+    "href": "index.html#how-to-use",
+    "title": "advent-of-agents",
+    "section": "How to use",
+    "text": "How to use\nFill me in please! Don’t forget code examples:\n\n1+1\n\n2",
+    "crumbs": [
+      "advent-of-agents"
+    ]
+  }
+]
